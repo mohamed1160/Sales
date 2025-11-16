@@ -64,8 +64,8 @@ export default function App() {
                 <div className="text-center text-3xl font-bold">Sales Dashboard</div>
             </header>
 
-            <div className="flex flex-row p-6 gap-6">
-                <div className="w-1/3 bg-[#3399] p-6 rounded-lg shadow-lg">
+            <div className="grid grid-cols-3 gap-6 p-6">
+                <div className="col-span-1 bg-[#3399] p-6 rounded-lg shadow-lg">
                     <h2 className="text-xl font-semibold mb-4 text-[#003366]">Sales Data</h2>
                     <ul className="space-y-2">
                         <li>Total Sales: {totalSales} LE</li>
@@ -73,7 +73,7 @@ export default function App() {
                     </ul>
                 </div>
 
-                <div className="w-2/3 bg-[#003366] p-6 rounded-lg shadow-lg overflow-auto max-h-[90vh]" >
+                <div className="col-span-2 bg-[#003366] p-6 rounded-lg shadow-lg overflow-auto max-h-[90vh]" >
                     <h2 className="text-xl font-semibold mb-4 text-white">Sales Table </h2>
                     <table className="w-full text-white border-collapse">
                         <thead>
